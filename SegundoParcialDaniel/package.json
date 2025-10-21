@@ -1,0 +1,11 @@
+{
+  "name": "segundoparcialdaniel",
+  "version": "1.0.0",
+  "description": "",
+  "main": "(Punto2.js) (Punto3.js) (Punto4.js) (Punto5.js)",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC"
+}
